@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SOUQ DZ — السوق الجزائري",
+      "hasCanvas": false,
+      "bodyTextLen": 1817,
+      "bodyTextHash": "f4b1786e004ad2b581097c01a40b0b900b9e192786adf8ee5bee0f71cfc581d9",
+      "bodyTextPrefix": "SOUQ DZ FR SOUQ DZ بيع واش عندك، واشري واش تحتاج صورة، سعر، ولاي",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SOUQ DZ — السوق الجزائري",
+      "hasCanvas": false,
+      "bodyTextLen": 1817,
+      "bodyTextHash": "f4b1786e004ad2b581097c01a40b0b900b9e192786adf8ee5bee0f71cfc581d9",
+      "bodyTextPrefix": "SOUQ DZ FR SOUQ DZ بيع واش عندك، واشري واش تحتاج صورة، سعر، ولاي",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
