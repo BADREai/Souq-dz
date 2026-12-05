@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Souq DZ</string>
+    <string name="title_activity_main">Souq DZ</string>
+    <string name="package_name">dz.souq.app</string>
+    <string name="custom_url_scheme">dz.souq.app</string>
+</resources>

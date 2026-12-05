@@ -1,0 +1,9 @@
+.vercel
+.env*
+
+node_modules/
+dist/
+.tanstack/
+
+.grok/
+attachments/

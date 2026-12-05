@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "@fontsource/cairo/arabic-400.css";
+@import "@fontsource/cairo/arabic-600.css";
+@import "@fontsource/cairo/arabic-700.css";
+@import "@fontsource/cairo/latin-400.css";
+@import "@fontsource/cairo/latin-600.css";
+@import "@fontsource/cairo/latin-700.css";
+@import "@fontsource/cairo/latin-ext-400.css";
+@import "@fontsource/cairo/latin-ext-600.css";
+@import "@fontsource/cairo/latin-ext-700.css";
+
+:root {
+  --bg: #f3f0e6;
+  --surface: #fffcf7;
+  --ink: #17211b;
+  --muted: #5c6b62;
+  --line: #e4ded0;
+  --primary: #0c6b3e;
+  --primary-ink: #f3fff7;
+  --danger: #8d2f2a;
+  --danger-ink: #fff6f4;
+  --soft: #e5f3eb;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0f1512;
+  --surface: #18211c;
+  --ink: #f2f6f3;
+  --muted: #a7b5ad;
+  --line: #2c3b33;
+  --primary: #3cba78;
+  --primary-ink: #062114;
+  --danger: #e07a72;
+  --danger-ink: #2a0d0c;
+  --soft: #163528;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Cairo", "Segoe UI", sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-danger: var(--danger);
+  --color-danger-ink: var(--danger-ink);
+  --color-soft: var(--soft);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
